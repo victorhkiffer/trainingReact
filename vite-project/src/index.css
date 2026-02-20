@@ -1,0 +1,10 @@
+.divBlusa{
+  border: 1px solid black;
+  height: 300px;
+  width: 300px;
+
+  img {
+    height: 200px;
+    width: 200px;
+  }
+}
